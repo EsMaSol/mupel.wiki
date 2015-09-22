@@ -1,5 +1,5 @@
 # *<p align="center">Installation of Linux x86 build systems</p>*
-[<img src="../../icons/back-button.png" alt="Back" width="100" height="40">](../install)
+[<img src="https://github.com/EsMaSol/mupel/blob/master/icons/back-button.png" alt="Back" width="100" height="40">](install)
 
 -------------
 
@@ -22,15 +22,15 @@ installation of them a button present to open it again for changes.
 
 The installer allow to add, update, reset or remove the selected build distributions.
 
-*<p align="center">![Help Image 1](linux-help-1.png)</p>*
+*<p align="center">![Help Image 1](https://github.com/EsMaSol/mupel/blob/master/docs/install/linux-help-1.png)</p>*
 
 --------------
 
 If you become after start the following message dialog, is the selected Distribution still active. 
-*<p align="center">![Help Image 2](linux-help-2.png)</p>*
+*<p align="center">![Help Image 2](https://github.com/EsMaSol/mupel/blob/master/docs/install/linux-help-2.png)</p>*
 
 In this case check your system that no where is active. On console you have always the name on begin. If yes type only exit and is leaving chroot then.
-*<p align="center">![Help Image 3](linux-help-3.png)</p>*
+*<p align="center">![Help Image 3](https://github.com/EsMaSol/mupel/blob/master/docs/install/linux-help-3.png)</p>*
 
 In the case it brings it without active chroot becomes it possible to have a before wrongly removed access (e.g. Power Reset).
 
@@ -55,17 +55,17 @@ a command is possible, only add it then to end e.g. ```utopic32 echo "Hello Worl
 
 After the start it ask you about the <b>sudo</b> password, this is required for installation of them on your
 system.
-*<p align="center">![Help Image 4](linux-help-4.png)</p>*
+*<p align="center">![Help Image 4](https://github.com/EsMaSol/mupel/blob/master/docs/install/linux-help-4.png)</p>*
 
 --------------
 
 Then it becomes active with progress dialogs until it is finished.
-*<p align="center">![Help Image 5](linux-help-5.png)</p>*
+*<p align="center">![Help Image 5](https://github.com/EsMaSol/mupel/blob/master/docs/install/linux-help-5.png)</p>*
 
 --------------
 
 On end it show you this which gives help about the use of them.
-*<p align="center">![Help Image 6](linux-help-6.png)</p>*
+*<p align="center">![Help Image 6](https://github.com/EsMaSol/mupel/blob/master/docs/install/linux-help-6.png)</p>*
 
 --------------
 
