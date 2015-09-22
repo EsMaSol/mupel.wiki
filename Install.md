@@ -16,7 +16,7 @@ Also must be the source of them somewhere on the home folder!
  - [Start of installation](#start-of-installation)
   - [Linux x86 system](#linux-x86-system)
   - [Windows](#windows-x86-system)
-   - [Installation](#windows-installation)
+    - [Installation](#windows-installation)
  - [Remove installed Mupel](#remove-installed-mupel)
 
 -------------
