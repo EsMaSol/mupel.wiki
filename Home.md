@@ -7,8 +7,8 @@
 -------------
 # Documentation
 
-* [Installation](install.md) - Explain how to install Mupel on your system.
-* [General usage](general-usage.md) - Overview and general usage of Mupel.
+* [Installation](Install.md) - Explain how to install Mupel on your system.
+* [General usage](General-Usage.md) - Overview and general usage of Mupel.
 * [Handle Git](git-handling.md) - Gives instructions how to git is used on loaded build sources.
 * [Build](build.md) - How to handle build of Kodi and CEF on available target systems.
 * [Settings](settings.md) - Instruct you about the available settings for them.
