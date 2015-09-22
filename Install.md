@@ -76,7 +76,7 @@ Open [Linux x86 installation guide](Install-Linux) for detailed instructions for
 
 ##### Windows Installation
 
-Open [Windows operation system installation guide](Install-Windows-Operation-System.md) for detailed instructions for installation of them.
+Open [Windows operation system installation guide](Install-Windows-Operation-System) for detailed instructions for installation of them.
 
 -------------
 ### Remove installed Mupel
