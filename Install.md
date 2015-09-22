@@ -70,11 +70,7 @@ Linux x86 system with 64 bit is the minimum required system for the use Mupel. I
 
 If related parts are installed also the use of 32 bit of them is possible, which allow build tests on Kodi and to create binary packages from CEF.
 
-<<<<<<< HEAD
 Open [Linux x86 installation guide](Install-Linux) for detailed instructions for installation of them.
-=======
-Open [Linux x86 installation guide](install/Install-Linux.md) for detailed instructions for installation of them.
->>>>>>> 65669c77bbda7a303e4b01b13ecab593709ae561
 
 #### Windows x86 System
 
