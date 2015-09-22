@@ -11,5 +11,6 @@ It allow the installation of different emulation systems to have support for sel
 
 <b><i>Note:</i></b> The control access from Mupel to them is with port Id 2222 on SSH fixed. It is possible to start several systems together, but the communication with SSH not possible then!
  
-
+Here is the first dialog of the installation system of them, which allow the definition of several options.
+ 
 *<p align="center">![Help Image 1](windows-help-1.png)</p>*
