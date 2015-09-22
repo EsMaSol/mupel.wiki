@@ -36,6 +36,6 @@ After the start it ask you about the <b>sudo</b> password, this is required for 
 
 The following informs you that now the emulation becomes started to allow installation of Windows with  the normal way. After you has done your work on them shut the Windows down and the installer Mupel is continued then.
 
-<b><i>Note:</i></b> What you are do there inside Windows is what you want. For the installation itself is no special dependency needed on end. Only Mupel itself need several parts on end which are in [Install Mupel dependencies in Windows](install-windows-build-dependencies) described.
+<b><i>Note:</i></b> What you are do there inside Windows is what you want. For the installation itself is no special dependency needed on end. Only Mupel itself need several parts to use it for build which are in [Install Mupel dependencies in Windows](install-windows-build-dependencies) described.
 
 *<p align="center">![Help Image 5](windows-help-4.png)</p>*
