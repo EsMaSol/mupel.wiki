@@ -78,7 +78,7 @@ Open [Linux x86 installation guide](Install-Linux) for detailed instructions for
 
 To use Windows inside Mupel is it needed to run related install part. There are several ways inside to add the support of them.
 
-For the use with [Kodi](http://kodi.tv) and [CEF](https://bitbucket.org/chromiumembedded/cef) are the standard dependencies needed. Only for Mupel are some further parts required (e.g. sshd) which are given from [Cygwin](https://www.cygwin.com/).
+For the use with [Kodi](http://kodi.tv) and [CEF](https://bitbucket.org/chromiumembedded/cef) are only the standard dependencies needed. Only for Mupel is it required to add some further parts (e.g. sshd) which given from [Cygwin](https://www.cygwin.com/).
 
 Open [Windows operation system installation guide](Install-Windows-Operation-System) for detailed instructions for installation of them.
 
