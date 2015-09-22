@@ -15,6 +15,8 @@ Also must be the source of them somewhere on the home folder!
  - [General](#general)
  - [Start of installation](#start-of-installation)
   - [Linux x86 system](#linux-x86-system)
+  - [Windows](#windows-x86-system)
+   - [Installation][#windows-installation)
  - [Remove installed Mupel](#remove-installed-mupel)
 
 -------------
@@ -69,6 +71,10 @@ Linux x86 system with 64 bit is the minimum required system for the use Mupel. I
 If related parts are installed also the use of 32 bit of them is possible, which allow build tests on Kodi and to create binary packages from CEF.
 
 Open [Linux x86 installation guide](Install-Linux) for detailed instructions for installation of them.
+
+#### Windows x86 System
+
+##### Windows Installation
 
 -------------
 ### Remove installed Mupel
