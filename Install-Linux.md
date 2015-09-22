@@ -53,8 +53,7 @@ a command is possible, only add it then to end e.g. ```utopic32 echo "Hello Worl
 
 --------------
 
-After the start it ask you about the <b>sudo</b> password, this is required for installation of them on your
-system.
+After the start it ask you about the <b>sudo</b> password, this is required for installation of them on your system.
 *<p align="center">![Help Image 4](linux-help-4.png)</p>*
 
 --------------
