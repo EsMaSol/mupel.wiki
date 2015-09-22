@@ -31,3 +31,11 @@ After press of OK button becomes a dialog opened to select the source Image whic
 
 After the start it ask you about the <b>sudo</b> password, this is required for installation of them on your system.
 *<p align="center">![Help Image 4](linux-help-4.png)</p>*
+
+-------------
+
+The following informs you that now the emulation becomes started to allow installation of Windows with  the normal way. After you has done your work on them shut the Windows down and the installer Mupel is continued then.
+
+<b><i>Note:</i></b> What you are do there inside Windows is what you want. For the installation itself is no special dependency needed on end. Only Mupel itself need several parts on end which are in [Install Mupel dependencies in Windows](install-windows-build-dependencies) described.
+
+*<p align="center">![Help Image 5](windows-help-4.png)</p>*
