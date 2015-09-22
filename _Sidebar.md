@@ -1,0 +1,4 @@
+ - [General](https://github.com/EsMaSol/mupel/wiki)
+ - [Start of installation](https://github.com/EsMaSol/mupel/wiki/Install)
+  - [Linux x86 system](https://github.com/EsMaSol/mupel/wiki/Install-Linux)
+ - [Remove installed Mupel](https://github.com/EsMaSol/mupel/wiki/Uninstall-Mupel)
