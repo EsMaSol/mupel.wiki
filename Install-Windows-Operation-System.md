@@ -43,6 +43,6 @@ The following informs you that now the emulation becomes started to allow instal
 -------------
 
 Now do your steps on Windows itself and shutdown them on end.
-*<p align="center">![Help Image 5](linux-help-5.png)</p>*
+*<p align="center">![Help Image 5](windows-help-5.png)</p>*
 
 -------------
