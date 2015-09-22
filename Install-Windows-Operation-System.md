@@ -13,6 +13,16 @@ It allow the installation of different emulation systems to have support for sel
  
 Here is the first dialog of the installation system of them, which allow the definition of several options.
 
-The following steps describe the way of installation from a standard DVD iso image.
+The following steps describe the way of installation from a standard DVD-ISO image.
 
 *<p align="center">![Help Image 1](windows-help-1.png)</p>*
+
+-------------
+
+If there is already a Windows present with given name becomes you asked to delete the old and install from new. If no becomes used stays the old system in and only the own QEmu related parts application parts becomes updated.
+*<p align="center">![Help Image 1](windows-help-3.png)</p>*
+
+-------------
+
+After press of OK button becomes a dialog opened to select the source Image which can be from normal DVD drive or a ISO image.
+*<p align="center">![Help Image 1](windows-help-2.png)</p>*
