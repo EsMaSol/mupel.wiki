@@ -15,6 +15,8 @@ Here is the first dialog of the installation system of them, which allow the def
 
 The following steps describe the way of installation from a standard DVD-ISO image.
 
+<b><i>Warning:</i></b> Currently must it be minimum Windows 8 to use OpenGL inside for Kodi, due to missing supported drivers about VMWare system graphics (which can also be present from QEmu)! Build itself is possible with Windows 7.
+
 *<p align="center">![Help Image 1](windows-help-1.png)</p>*
 
 -------------
