@@ -106,21 +106,42 @@ ssh –v localhost
 
 You’ll be asked if you want to continue connecting, so enter “yes” and then enter your password at the prompt. Remember that when you enter your username, it is case-sensitive!
 
-*<p align="center">![Help Image 16](Windows-SSH-15a.png)</p>*
+*<p align="center">![Help Image 15](Windows-SSH-15a.png)</p>*
 
 If everything worked out well, you’ll see a normal bash prompt.
 
 -------------
 
-*<p align="center">![Help Image 17](Windows-SSH-19.png)</p>*
+### Allow external access to SSH port 22
 
-*<p align="center">![Help Image 18](Windows-SSH-20.png)</p>*
+*<p align="center">![Help Image 15a](Windows-Java-4.png)</p>*
+Click the start button and select <b>```Settings```</b>
 
-*<p align="center">![Help Image 19](Windows-SSH-21.png)</p>*
+*<p align="center">![Help Image 16](Windows-SSH-16.png)</p>*
+Go on settings to <b>```About```</b> and select <b>```Additional administrative tools```</b>.
 
-*<p align="center">![Help Image 20](Windows-SSH-22.png)</p>*
+*<p align="center">![Help Image 17](Windows-SSH-17.png)</p>*
+Then go there on <b>```Quick access```</b> and select <b>```Windows Firewall with Advanced Security```</b>.
 
-*<p align="center">![Help Image 21](Windows-SSH-23.png)</p>*
+*<p align="center">![Help Image 18](Windows-SSH-18.png)</p>*
+On <b>```Inbound Rules```</b> make a right click and select <b>```New Rule...```</b>.
+
+*<p align="center">![Help Image 19](Windows-SSH-19.png)</p>*
+Select as rule type <b>Port</b> and click <b>```Next >```</b>.
+
+*<p align="center">![Help Image 20](Windows-SSH-20.png)</p>*
+Use field <b>```Specific local ports```</b> and write in <b>22</b> (SSH access port), leave rule on top by <b>```TCP```</b>. Then click <b>```Next >```</b>.
+
+*<p align="center">![Help Image 21](Windows-SSH-21.png)</p>*
+In this field leave everything selected. It must be Public to allow SSH access from Parent system.
+
+*<p align="center">![Help Image 22](Windows-SSH-22.png)</p>*
+Use <b>```Allow the connection```</b> inside this dialog.
+
+*<p align="center">![Help Image 23](Windows-SSH-23.png)</p>*
+Insert the <b>Name</b> and <b>Description</b> you want to have. Click <b>```Finish```</b> and everything is done.
+
+-------------
 
 *<p align="center">![Help Image 22](Windows-SSH-24.png)</p>*
 
