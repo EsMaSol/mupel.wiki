@@ -110,9 +110,9 @@ You’ll be asked if you want to continue connecting, so enter “yes” and the
 
 If everything worked out well, you’ll see a normal bash prompt.
 
-*<p align="center">![Help Image 17](Windows-SSH-19.png)</p>*
-
 -------------
+
+*<p align="center">![Help Image 17](Windows-SSH-19.png)</p>*
 
 *<p align="center">![Help Image 18](Windows-SSH-20.png)</p>*
 
