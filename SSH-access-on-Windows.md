@@ -72,7 +72,7 @@ You can either restart, or enter the following command to start the sshd service
 ```
 net start sshd
 ```
-*<p align="center">![Help Image 13](Windows-SSH-13.png)</p>*
+*<p align="center">![Help Image 13](Windows-SSH-15.png)</p>*
 
 Now, you can type “exit” to close this Cygwin instance.
 
@@ -85,48 +85,48 @@ Next, we’ll create the appropriate SSH keys for your user account. Open up Cyg
 ssh-user-config
 ```
 
-*<p align="center">![Help Image 14](Windows-SSH-14.png)</p>*
+*<p align="center">![Help Image 14](Windows-SSH-16.png)</p>*
 
 You’ll be asked to create specific keys for your user account, so use what you need. I went ahead and said “no” to the first question, and “yes” to the second.
 
-*<p align="center">![Help Image 15](Windows-SSH-15.png)</p>*
+*<p align="center">![Help Image 15](Windows-SSH-17.png)</p>*
 
 SSH2 is more secure, so that’s what I recommend to you. After entering a password, you’ll be asked if you want to use that ID to access your machine. Type “yes”.
 
-*<p align="center">![Help Image 16](Windows-SSH-16.png)</p>*
+*<p align="center">![Help Image 16](Windows-SSH-18.png)</p>*
 
 Next, you’ll be asked to create an SSH2 DSA ID file, if you want to use password-less access. I declined at this step.
 
-*<p align="center">![Help Image 17](Windows-SSH-17.png)</p>*
+*<p align="center">![Help Image 17](Windows-SSH-19.png)</p>*
 
 That’s it! You’re all configured. If you want to test your configuration really quickly, enter the following command in your Cygwin window:
 ```
 ssh –v localhost
 ```
 
-*<p align="center">![Help Image 18](Windows-SSH-18.png)</p>*
+*<p align="center">![Help Image 18](Windows-SSH-20.png)</p>*
 
 You’ll be asked if you want to continue connecting, so enter “yes” and then enter your password at the prompt. Remember that when you enter your username, it is case-sensitive!
 
-*<p align="center">![Help Image 19](Windows-SSH-19.png)</p>*
+*<p align="center">![Help Image 19](Windows-SSH-21.png)</p>*
 
 If everything worked out well, you’ll see a normal bash prompt.
 
-*<p align="center">![Help Image 20](Windows-SSH-20.png)</p>*
+*<p align="center">![Help Image 20](Windows-SSH-22.png)</p>*
 
 -------------
 
-*<p align="center">![Help Image 21](Windows-SSH-21.png)</p>*
+*<p align="center">![Help Image 21](Windows-SSH-23.png)</p>*
 
-*<p align="center">![Help Image 22](Windows-SSH-22.png)</p>*
+*<p align="center">![Help Image 22](Windows-SSH-24.png)</p>*
 
-*<p align="center">![Help Image 23](Windows-SSH-23.png)</p>*
+*<p align="center">![Help Image 23](Windows-SSH-25.png)</p>*
 
-*<p align="center">![Help Image 24](Windows-SSH-24.png)</p>*
+*<p align="center">![Help Image 24](Windows-SSH-26.png)</p>*
 
-*<p align="center">![Help Image 25](Windows-SSH-25.png)</p>*
+*<p align="center">![Help Image 25](Windows-SSH-27.png)</p>*
 
-*<p align="center">![Help Image 26](Windows-SSH-26.png)</p>*
+*<p align="center">![Help Image 26](Windows-SSH-28.png)</p>*
 
 -------------
 
