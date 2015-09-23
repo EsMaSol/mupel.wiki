@@ -26,3 +26,21 @@ Unlike in most Linux distros, OpenSSH won’t automatically configure itself to 
 This will make sure we have the proper privileges for everything. You’ll see an empty Cygwin window come up. If you try now you become the on image below visible error.
 
 *<p align="center">![Help Image 2](Windows-SSH-2.png)</p>*
+
+Enter the following command:
+```
+ssh-host-config
+```
+
+*<p align="center">![Help Image 4](Windows-SSH-4.png)</p>*
+
+You’ll see the script generate some default files, and then you’ll be prompted for whether or not you want to enable “Privilege Separation.” It’s on by default in standard installations of OpenSSH on other systems, so go ahead and say “yes” to the prompt.
+
+*<p align="center">![Help Image 5](Windows-SSH-5.png)</p>*
+
+You’ll be prompted to create a new account with special privileges. Select “yes” and the script will continue.
+
+
+-------------
+
+### 
