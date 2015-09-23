@@ -67,5 +67,5 @@ Then everything is done and brings you the end dialog and optional a detailed vi
 
 -------------
 
-On end of installation have you this Icon on selected folder for them and inside your main menu. If on more as one Windows system is present have you also a selection of system to start.
+On end of installation have you this Icon on selected folder for them and inside your main menu. If more as one Windows system is present have you also a selection of system to start.
 *<p align="center">![Help Image 11](windows-help-11.png)![Help Image 10](windows-help-10.png)</p>*
