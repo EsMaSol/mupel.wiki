@@ -82,6 +82,8 @@ For the use with [Kodi](http://kodi.tv) and [CEF](https://bitbucket.org/chromium
 
 Open [Windows operation system installation guide](Windows-Install) for detailed instructions for installation of them.
 
+Further are on Windows several parts needed to use with Mupel, see [Installation of needed Windows Applications](Windows-Applications).
+
 -------------
 ### Remove installed Mupel
 
