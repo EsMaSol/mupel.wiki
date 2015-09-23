@@ -21,4 +21,8 @@ You’ll see a package called <b>“openssh”</b>. Click under the <b>“New”
 
 Unlike in most Linux distros, OpenSSH won’t automatically configure itself to run and just work. We need to perform a few easy steps. First, right-click your Cygwin shortcut, and click on <b>```Run as administrator```</b>
 
+*<p align="center">![Help Image 3](Windows-SSH-3.png)</p>*
+
+This will make sure we have the proper privileges for everything. You’ll see an empty Cygwin window come up. If you try now you become the on image below visible error.
+
 *<p align="center">![Help Image 2](Windows-SSH-2.png)</p>*
