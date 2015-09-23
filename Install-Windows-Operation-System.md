@@ -48,3 +48,19 @@ Now do your steps on Windows itself and shutdown them on end.
 *<p align="center">![Help Image 5](windows-help-5.png)</p>*
 
 -------------
+
+After you have exited QEmu becomes you asked about the folders to share with Windows. The share becomes be done over the samba created from QEmu itself and is available on Windows with ```\\10.0.2.4\qemu```. As default is your <b>$HOME</b> (```\\10.0.2.4\qemu\home```) and the folder where Mupel itself (```\\10.0.2.4\qemu\build```) is shared with them. 
+
+You can add also another directory there.
+
+<b><i>Note:</i></b> All defined shares are available to all emulation build systems, see ```~/.mupel/systems/data_share/base``` on your system.
+*<p align="center">![Help Image 6](windows-help-6.png)</p>*
+
+First you become asked about the folder do share, after the selection of them can you change the name used for the share in QEmu's smbfs. After them becomes you asked again for another one, this comes so long until you say "No".
+*<p align="center">![Help Image 7](windows-help-7.png)</p>*
+
+-------------
+
+Then everything is done and brings you the end dialog and optional a detailed view of them.
+*<p align="center">![Help Image 8](windows-help-8.png)</p>*
+*<p align="center">![Help Image 9](windows-help-9.png)</p>*
