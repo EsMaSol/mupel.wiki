@@ -16,6 +16,7 @@ Then move the icon from text field to your <b>```This PC```</b> icon.
 -------------
 
 Then becomes the <b>```Map Network Drive```</b> Dialog opened, check there that you use Drive <b>```Z:```</b> and press OK.
+
 <b><i>Note:</b></i> Scripts from Mupel used inside Windows are fixed to access on drive <b>```Z:```</b>.
 
 *<p align="center">![Help Image 1](Windows-samba-2.png)</p>*
