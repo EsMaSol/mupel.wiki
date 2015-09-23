@@ -79,5 +79,5 @@ On end of installation have you this Icon on selected folder for them and inside
 On first start becomes you informed that the ssh access needed keys becomes read from emulation disk.
 
 <b><i>Caution:</i></b> Make sure you have nothing done before by hand with ```qemu-nbd --connect=/dev/nbd0 ...```, this becomes forced to disconnect then!
-*<p align="center">![Help Image 12](windows-help-26.png)</p>*
+*<p align="center">![Help Image 12](Windows-SSH-26.png)</p>*
 To create SSH access see [SSH access on Windows](SSH-access-on-Windows).
