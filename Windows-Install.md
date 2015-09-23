@@ -49,7 +49,7 @@ Now do your steps on Windows itself and shutdown them on end.
 
 -------------
 
-After you have exited QEmu becomes you asked about the folders to share with Windows. The share becomes be done over the samba created from QEmu itself and is available on Windows with ```\\10.0.2.4\qemu```. As default is your <b>$HOME</b> (```\\10.0.2.4\qemu\home```) and the folder where Mupel itself (```\\10.0.2.4\qemu\build```) is shared with them. 
+After you have exited QEmu becomes you asked about the folders to share with Windows. The share becomes be done over the samba created from QEmu itself and is available on Windows with ```\\10.0.2.4\qemu```. As default is your <b>$HOME</b> (```\\10.0.2.4\qemu\home```) and the folder where Mupel itself (```\\10.0.2.4\qemu\build```) shared with them. 
 
 You can add also another directory there.
 
