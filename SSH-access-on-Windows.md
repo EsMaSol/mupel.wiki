@@ -147,17 +147,23 @@ Insert the <b>Name</b> and <b>Description</b> you want to have. Click <b>```Fini
 
 There are two ways possible to add the needed SSH security keys to the global base system. One is the normal by hand how it was done in above description for the emulation system, which is shown on the last two images below.
 
+*<p align="center">![Help Image 26](Windows-SSH-26.png)</p>*
+
 But the manual ways is not needed normally. After press of Start Icon from the emulation, becomes the system checked. If it is not present becomes the Emulation hard disk mounted and the needed keys read from there and added to the base inside the <b>```$HOME/.ssh/config```</b> and <b>```$HOME/.ssh/known_hosts```</b>. 
 
 After them can be ssh accessed by the use of the system name given during install of the Windows. As example:
 ```
 ssh emu-windows-windows-10-64bit -l Alwin
 ```
-
-*<p align="center">![Help Image 26](Windows-SSH-26.png)</p>*
+<b><i>Note:</b><i> By the way above is the use of IP not included and if becomes used is the access not certificated. Only with the emulation system name possible.
 
 Here the manual way to add allow access to emulation system.
 *<p align="center">![Help Image 24](Windows-SSH-24.png)</p>*
+Write:
+```
+ssh localhost -p 2222 -l Alwin
+```
+After you press enter is the access by the call of the IP OK
 
 *<p align="center">![Help Image 25](Windows-SSH-25.png)</p>*
 
