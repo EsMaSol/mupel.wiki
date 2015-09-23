@@ -3,7 +3,7 @@
   * [Linux x86 system](https://github.com/EsMaSol/mupel/wiki/Install-Linux)
   * Windows System
     * [Operating System](https://github.com/EsMaSol/mupel/wiki/Windows-Install)
-    * [Applications](https://github.com/EsMaSol/mupel/wiki/Windows-Install-Apps)
+    * [Applications](https://github.com/EsMaSol/mupel/wiki/Windows-Applications)
 * [General usage](https://github.com/EsMaSol/mupel/wiki/General-Usage)
 * [Handle Git](https://github.com/EsMaSol/mupel/wiki/git-handling)
 * [Build](https://github.com/EsMaSol/mupel/wiki/Build)
