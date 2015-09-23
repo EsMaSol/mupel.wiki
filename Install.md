@@ -80,7 +80,7 @@ To use Windows inside Mupel is it needed to run related install part. There are 
 
 For the use with [Kodi](http://kodi.tv) and [CEF](https://bitbucket.org/chromiumembedded/cef) are only the standard dependencies needed. Only for Mupel is it required to add some further parts (e.g. sshd) which given from [Cygwin](https://www.cygwin.com/).
 
-Open [Windows operation system installation guide](Install-Windows-Operation-System) for detailed instructions for installation of them.
+Open [Windows operation system installation guide](Windows-Install) for detailed instructions for installation of them.
 
 -------------
 ### Remove installed Mupel
