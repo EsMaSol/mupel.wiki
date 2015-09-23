@@ -170,4 +170,4 @@ After you press enter is the access by the call of the IP OK
 
 -------------
 
-### 
+The most of above How to is taken from http://www.howtogeek.com/howto/41560/how-to-get-ssh-command-line-access-to-windows-7-using-cygwin/ and reworked to newest Version.
