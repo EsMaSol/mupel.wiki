@@ -26,6 +26,10 @@ If there is already a Windows present with given name becomes you asked to delet
 
 -------------
 
+If you has selected <b>"Due you want to include virtual additional disk to Windows?"</b> becomes you asked how to add it, you can create a new or select a existing (which can be shared with others).
+*<p align="center">![Help Image 13](windows-help-13.png)</p>*
+
+-------------
 After press of OK button becomes a dialog opened to select the source Image which can be from normal DVD drive or a ISO image.
 *<p align="center">![Help Image 3](windows-help-2.png)</p>*
 
