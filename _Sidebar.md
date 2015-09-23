@@ -5,6 +5,7 @@
     * [Operating System](https://github.com/EsMaSol/mupel/wiki/Windows-Install)
     * [Applications](https://github.com/EsMaSol/mupel/wiki/Windows-Applications)
       * [Samba](https://github.com/EsMaSol/mupel/wiki/Samba-on-Windows-with-emulation)
+      * [SSH access](https://github.com/EsMaSol/mupel/wiki/SSH-access-on-Windows)
 * [General usage](https://github.com/EsMaSol/mupel/wiki/General-Usage)
 * [Handle Git](https://github.com/EsMaSol/mupel/wiki/git-handling)
 * [Build](https://github.com/EsMaSol/mupel/wiki/Build)
