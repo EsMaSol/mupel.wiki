@@ -64,3 +64,8 @@ First you become asked about the folder do share, after the selection of them ca
 Then everything is done and brings you the end dialog and optional a detailed view of them.
 *<p align="center">![Help Image 8](windows-help-8.png)</p>*
 *<p align="center">![Help Image 9](windows-help-9.png)</p>*
+
+-------------
+
+On end of installation have you this Icon on selected folder for them and inside your main menu. If on more as one Windows system is present have you also a selection of system to start.
+*<p align="center">![Help Image 8](windows-help-10.png)![Help Image 8](windows-help-11.png)</p>*
