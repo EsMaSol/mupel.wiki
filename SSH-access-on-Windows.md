@@ -106,15 +106,17 @@ ssh –v localhost
 
 You’ll be asked if you want to continue connecting, so enter “yes” and then enter your password at the prompt. Remember that when you enter your username, it is case-sensitive!
 
-*<p align="center">![Help Image 17](Windows-SSH-19.png)</p>*
+*<p align="center">![Help Image 16](Windows-SSH-15a.png)</p>*
 
 If everything worked out well, you’ll see a normal bash prompt.
+
+*<p align="center">![Help Image 17](Windows-SSH-19.png)</p>*
+
+-------------
 
 *<p align="center">![Help Image 18](Windows-SSH-20.png)</p>*
 
 *<p align="center">![Help Image 19](Windows-SSH-21.png)</p>*
-
--------------
 
 *<p align="center">![Help Image 20](Windows-SSH-22.png)</p>*
 
