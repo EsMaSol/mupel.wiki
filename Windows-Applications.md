@@ -4,4 +4,4 @@
 -------------
 
 Here a help descriptions of needed parts to use Windows on Mupel system.
-- [Create Samba file system access to QEmu](Windows-Emu-Samba)
+- [Create Samba file system access to QEmu](Samba-on-Windows-with-emulation)
