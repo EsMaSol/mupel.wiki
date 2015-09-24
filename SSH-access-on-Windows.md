@@ -151,6 +151,8 @@ There are two ways possible to add the needed SSH security keys to the global ba
 
 But the manual ways is not needed normally. After press of Start Icon from the emulation, becomes the system checked. If it is not present becomes the Emulation hard disk mounted and the needed keys read from there and added to the base inside the <b>```$HOME/.ssh/config```</b> and <b>```$HOME/.ssh/known_hosts```</b>. 
 
+This is needed to prevent problems if more as one Windows is installed, all of them using IP 127.0.0.1 with from 22 to 2222 translated port on base system, for this becomes it added with identifiers inside the config from SSH. With them is connection not related to IP but only to the emulation name.
+
 After them can be ssh accessed by the use of the system name given during install of the Windows. As example:
 ```
 ssh emu-windows-windows-10-64bit -l Alwin
