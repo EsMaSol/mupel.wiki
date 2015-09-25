@@ -10,6 +10,7 @@
       * [SSH access](https://github.com/EsMaSol/mupel/wiki/SSH-access-on-Windows)
     * [Application (Auto)](https://github.com/EsMaSol/mupel/wiki/Windows-Auto-Applications)
       * [apt-cyg](https://github.com/EsMaSol/mupel/wiki/apt-cyg)
+      * [depot_tools](https://github.com/EsMaSol/mupel/wiki/depot_tools)
 * [General usage](https://github.com/EsMaSol/mupel/wiki/General-Usage)
 * [Handle Git](https://github.com/EsMaSol/mupel/wiki/git-handling)
 * [Build](https://github.com/EsMaSol/mupel/wiki/Build)
