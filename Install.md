@@ -84,7 +84,7 @@ Open [Windows operation system installation guide](Windows-Install) for detailed
 
 Further are on Windows several parts needed to use with Mupel, which need to become installed manually, see [Installation of needed Windows Applications](Windows-Applications). 
 
-Further are there also other parts which becomes installed automatically on the Cygwin system to reduce the amount of work for the user. The used parts from there described here [Automatic installed Application](https://github.com/EsMaSol/mupel/wiki/Windows-Auto-Applications)
+Further are there also other parts which becomes installed automatically on the Cygwin system to reduce the amount of work for the user. The used parts from there described here [Automatic installed Application](https://github.com/EsMaSol/mupel/wiki/Windows-Auto-Applications).
 
 -------------
 ### Remove installed Mupel
