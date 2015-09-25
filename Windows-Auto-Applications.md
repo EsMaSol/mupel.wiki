@@ -8,4 +8,4 @@ Here a help descriptions of needed parts to use Windows on Mupel system which ar
 The automatic is only be used on the Cygwin system, nothing on the main Windows side.
 
 Here a descriptions of needed parts to use Windows on Mupel system.
-- [Visual Studio 2013](Visual-Studio-2013)
+- [apt-cyg](apt-cyg)
