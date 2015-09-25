@@ -9,6 +9,8 @@ The installation from them are available by the global installation <b>./mupel-i
 
 It allow the installation of different emulation systems to have support for selection of needed independent Windows versions.
 
+<b>For Chromium and CEF, must you have Windows 7 x64 or later. x86 OSs are unsupported.</b>
+
 <b><i>Note:</i></b> The control access from Mupel to them is with port Id 2222 on SSH fixed. It is possible to start several systems together, but the communication with SSH not possible then!
  
 Here is the first dialog of the installation system of them, which allow the definition of several options.
