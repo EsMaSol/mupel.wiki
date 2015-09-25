@@ -6,6 +6,8 @@
     * [Applications (Manual)](https://github.com/EsMaSol/mupel/wiki/Windows-Applications)
       * [Visual Studio 2013](https://github.com/EsMaSol/mupel/wiki/Visual-Studio-2013)
       * [Windows 8.1 SDK](https://github.com/EsMaSol/mupel/wiki/Windows-8.1-SDK)
+      * [Microsoft DirectX SDK](https://github.com/EsMaSol/mupel/wiki/Microsoft-DirectX-SDK)
+      * [Nullsoft scriptable install system](https://github.com/EsMaSol/mupel/wiki/Nullsoft-scriptable-install-system)
       * [Samba](https://github.com/EsMaSol/mupel/wiki/Samba-on-Windows-with-emulation)
       * [SSH access](https://github.com/EsMaSol/mupel/wiki/SSH-access-on-Windows)
     * [Application (Auto)](https://github.com/EsMaSol/mupel/wiki/Windows-Auto-Applications)
