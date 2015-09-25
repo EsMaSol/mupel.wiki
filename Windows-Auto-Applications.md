@@ -9,3 +9,4 @@ The automatic is only be used on the Cygwin system, nothing on the main Windows 
 
 Here a descriptions of needed parts to use Windows on Mupel system.
 - [apt-cyg](apt-cyg)
+- [depot_tools](depot_tools)
