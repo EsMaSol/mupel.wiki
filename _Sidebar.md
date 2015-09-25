@@ -1,7 +1,7 @@
 * [General](https://github.com/EsMaSol/mupel/wiki)
 * [Installation](https://github.com/EsMaSol/mupel/wiki/Install)
   * [Linux x86 system](https://github.com/EsMaSol/mupel/wiki/Install-Linux)
-  * Windows System
+  * [Windows System](https://github.com/EsMaSol/mupel/wiki/Windows-System)
     * [Operating System](https://github.com/EsMaSol/mupel/wiki/Windows-Install)
     * [Applications (Manual)](https://github.com/EsMaSol/mupel/wiki/Windows-Applications)
       * [Visual Studio 2013](https://github.com/EsMaSol/mupel/wiki/Visual-Studio-2013)
@@ -18,6 +18,7 @@
       * [cmake](https://github.com/EsMaSol/mupel/wiki/cmake-on-windows)
       * [7z](https://github.com/EsMaSol/mupel/wiki/7z-on-windows)
       * [Others](https://github.com/EsMaSol/mupel/wiki/others-on-windows)
+  * [Mac OS X System](https://github.com/EsMaSol/mupel/wiki/Mac-OS-X-System)
 * [General usage](https://github.com/EsMaSol/mupel/wiki/General-Usage)
 * [Handle Git](https://github.com/EsMaSol/mupel/wiki/git-handling)
 * [Build](https://github.com/EsMaSol/mupel/wiki/Build)
