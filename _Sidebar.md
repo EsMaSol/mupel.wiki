@@ -4,9 +4,9 @@
   * Windows System
     * [Operating System](https://github.com/EsMaSol/mupel/wiki/Windows-Install)
     * [Applications (Manual)](https://github.com/EsMaSol/mupel/wiki/Windows-Applications)
-      * [Visual Studio 2013](https://github.com/EsMaSol/mupel/wiki/Visual-Studio-2013)
-      * [Samba](https://github.com/EsMaSol/mupel/wiki/Samba-on-Windows-with-emulation)
-      * [SSH access](https://github.com/EsMaSol/mupel/wiki/SSH-access-on-Windows)
+     * [Visual Studio 2013](https://github.com/EsMaSol/mupel/wiki/Visual-Studio-2013)
+     * [Samba](https://github.com/EsMaSol/mupel/wiki/Samba-on-Windows-with-emulation)
+     * [SSH access](https://github.com/EsMaSol/mupel/wiki/SSH-access-on-Windows)
     * [Application (Automatic)](https://github.com/EsMaSol/mupel/wiki/Windows-Auto-Applications)
 * [General usage](https://github.com/EsMaSol/mupel/wiki/General-Usage)
 * [Handle Git](https://github.com/EsMaSol/mupel/wiki/git-handling)
