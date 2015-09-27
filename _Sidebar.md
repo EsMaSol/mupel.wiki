@@ -24,7 +24,7 @@
   * [Mac OS X System](https://github.com/EsMaSol/mupel/wiki/Mac-OS-X-System)
     * [Operating System](https://github.com/EsMaSol/mupel/wiki/Mac-OS-X-Install)
     * [Applications (Manual)](https://github.com/EsMaSol/mupel/wiki/Mac-OS-X-Applications)
-      * [7Zip Browser](https://github.com/EsMaSol/mupel/wiki/7zip-on-mac)
+      * [xcode](https://github.com/EsMaSol/mupel/wiki/7zip-on-mac)
 * [General usage](https://github.com/EsMaSol/mupel/wiki/General-Usage)
 * [Handle Git](https://github.com/EsMaSol/mupel/wiki/git-handling)
 * [Build](https://github.com/EsMaSol/mupel/wiki/Build)
