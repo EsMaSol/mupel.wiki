@@ -1,5 +1,5 @@
-# *<p align="center">Installation of needed Applications and setup of Windows for Mupel</p>*
-[<img src="https://github.com/EsMaSol/mupel/blob/master/icons/back-button.png" alt="Back" width="100" height="40">](install#windows-installation)
+# *<p align="center">Installation of needed Applications and setup of Mac OS X for Mupel</p>*
+[<img src="https://github.com/EsMaSol/mupel/blob/master/icons/back-button.png" alt="Back" width="100" height="40">](install#mac-os-x-installation)
 
 -------------
 
