@@ -1,3 +1,5 @@
+<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+
 # *<p align="center">Mupel </p>*
 #### *<p align="center">Kodi's multiplatform build environment system on Linux</p>*
 *<p align="center">![alt tag](https://github.com/EsMaSol/mupel/blob/master/icons/icon-mupel-128x128.png)</p>*
