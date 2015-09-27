@@ -2,6 +2,10 @@
 
 <script type="text/javascript" src="jquery.collapsible-menus.min.js"></script>
 
+$(function() {
+    $('#menu').collapsible();
+});
+
 <ul id="menu">
     <li>Item 1</li>
     <li>Item 2</li>
