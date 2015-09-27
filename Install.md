@@ -86,6 +86,8 @@ Further are on Windows several parts needed to use with Mupel, which need to bec
 
 Further are there also other parts which becomes installed automatically on the Cygwin system to reduce the amount of work for the user. The used parts from there described here [Automatic installed Application](https://github.com/EsMaSol/mupel/wiki/Windows-Auto-Applications).
 
+#### Mac OS X System
+
 -------------
 ### Remove installed Mupel
 
