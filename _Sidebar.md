@@ -1,5 +1,8 @@
 * [General](https://github.com/EsMaSol/mupel/wiki)
 * [Installation](https://github.com/EsMaSol/mupel/wiki/Install)
+  * [Mupel](https://github.com/EsMaSol/mupel/wiki/Install-Mupel)
+    * [Application (Auto)](https://github.com/EsMaSol/mupel/wiki/Mupel-Auto-Applications)
+      * [git-pulls](https://github.com/EsMaSol/mupel/wiki/git-pulls)
   * [Linux x86 system](https://github.com/EsMaSol/mupel/wiki/Install-Linux)
   * [Windows System](https://github.com/EsMaSol/mupel/wiki/Windows-System)
     * [Operating System](https://github.com/EsMaSol/mupel/wiki/Windows-Install)
