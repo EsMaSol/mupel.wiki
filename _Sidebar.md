@@ -1,5 +1,20 @@
 <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
 
+<script type="text/javascript" src="jquery.collapsible-menus.min.js"></script>
+
+<ul id="menu">
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>
+        <ul>
+            <li>Nested Item 1</li>
+            <li>Nested Item 2</li>
+            <li>Nested Item 3</li>
+        </ul>
+    </li>
+    <li>Item 3</li>
+</ul>
+
 * [General](https://github.com/EsMaSol/mupel/wiki)
 * [Installation](https://github.com/EsMaSol/mupel/wiki/Install)
   * [Mupel](https://github.com/EsMaSol/mupel/wiki/Install-Mupel)
