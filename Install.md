@@ -35,11 +35,22 @@ As next select the Kodi (xbmc) branch where you want to start (default is master
 Then if you want to include CEF comes this branch where you want to start (default is there currently 2526-kodi):
 *<p align="center">![Help Image 6](Mupel-Install-6.png)</p>*
 
-<b>Step 6 (Optional):</b>
+<b>Step 6a (Optional):</b>
 If you have selected Mac OS X and needed script for them is not present, can you select a own which maybe handle SSH connection to a external System (Script name is fixed to ```install-systembuild-mac-osx```. 
 *<p align="center">![Help Image 7](Mupel-Install-7.png)</p>*
 <b>Note:</b> The dialog before becomes ignored if needed script is present on ```./tools/mac-osx/install-systembuild-mac-osx```
 (<b>TODO:</b> A helper script must be created for the future which allow access to external normal Mac OS X PC)
+
+<b>Step 6b (Optional):</b>
+If you cancel the selection becomes you asked to try again, if you press "No" becomes it cancelled for Mac OS X
+*<p align="center">![Help Image 8](Mupel-Install-8.png)</p>*
+
+<b>Step 6c (Optional):</b>
+If you canceled to script selection can you continue install without them (Mac OS X disabled) or cancel the complete install:
+*<p align="center">![Help Image 9](Mupel-Install-9.png)</p>*
+
+<b>Step 7 (Optional):</b>
+The same as before comes if you has selected Apple iOS to install for cross platform build.
 
 ### Table of Contents
  - [General](#general)
