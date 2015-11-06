@@ -56,10 +56,14 @@ If you canceled to script selection can you continue install without them (Mac O
 <b>Step 7 (Optional):</b>
 The same as before comes if you has selected Apple iOS to install for cross platform build.
 
-<b>Step 8:</b>
-Now becomes <b>Chromium depot tools</b> and the CEF source code automatic loaded (if enabled):
+<b>Step 8a:</b>
+Now becomes <b>Chromium depot tools</b> loaded:
 *<p align="center">![Help Image 10](Mupel-Install-10.png)</p>*
+
+<b>Step 8b:</b>
+Kodi and the CEF (if enabled) source code automatic loaded:
 *<p align="center">![Help Image 11](Mupel-Install-11.png)</p>*
+*<p align="center">![Help Image 12](Mupel-Install-12.png)</p>*
 
 <b>Step 8:</b>
 Now you go over the steps of enabled systems:
