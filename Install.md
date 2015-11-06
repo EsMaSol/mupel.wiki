@@ -35,6 +35,10 @@ As next select the Kodi (xbmc) branch where you want to start (default is master
 Then if you want to include CEF comes this branch where you want to start (default is there currently 2526-kodi):
 *<p align="center">![Help Image 6](Mupel-Install-6.png)</p>*
 
+<b>Step 6 (Optional):</b>
+If you have selected Mac OS X and needed script for them is not present, can you select a own which maybe handle SSH connection to a external System. (TODO: A helper script must be created for the future which allow access to external normal Mac OS X PC)
+*<p align="center">![Help Image 7](Mupel-Install-7.png)</p>*
+
 ### Table of Contents
  - [General](#general)
  - [Start of installation](#start-of-installation)
