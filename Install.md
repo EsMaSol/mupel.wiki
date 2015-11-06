@@ -111,7 +111,7 @@ Now comes the original Kodi and the CEF (if enabled) base source code automatic 
 *<p align="center">![Help Image 11](Mupel-Install-11.png)</p>*
 *<p align="center">![Help Image 12](Mupel-Install-12.png)</p>*
 
-<b>Step 8:</b>
+<b>Step 9:</b>
 Now you go over the steps of enabled systems:
 #### Linux x86 system - [Help](Install-Linux)
 
