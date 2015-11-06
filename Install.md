@@ -63,7 +63,7 @@ Now becomes <b>Chromium depot tools</b> and the CEF source code automatic loaded
 
 <b>Step 8:</b>
 Now you go over the steps of enabled systems:
- - [Linux installation help](Install-Linux)
+ 1. [Linux installation help](Install-Linux)
 
 ### Table of Contents
  - [General](#general)
