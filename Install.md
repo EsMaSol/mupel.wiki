@@ -107,7 +107,7 @@ Now becomes <b>Chromium depot tools</b> loaded:
 *<p align="center">![Help Image 10](Mupel-Install-10.png)</p>*
 
 <b>Step 8b:</b>
-Kodi and the CEF (if enabled) source code automatic loaded:
+Now comes the original Kodi and the CEF (if enabled) base source code automatic loaded, to allow checks for pull requests:
 *<p align="center">![Help Image 11](Mupel-Install-11.png)</p>*
 *<p align="center">![Help Image 12](Mupel-Install-12.png)</p>*
 
