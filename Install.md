@@ -22,7 +22,8 @@ Change to them and start mupel-install:
 cd Mupel
 ./mupel-install
 ```
-
+<b>Step 3:</b>
+Select what you want to include:
 *<p align="center">![Help Image 4](Mupel-Install-4.png)</p>*
 
 ### Table of Contents
