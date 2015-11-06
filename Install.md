@@ -3,8 +3,10 @@
 
 -------------
 
-For installation of Mupel is a Debian or Ubuntu 64 bit x86 system required. This is to have the needed dependencies for
+For installation of Mupel and use complete is a Debian or Ubuntu 64 bit x86 system required. This is to have the needed dependencies for
 them on known distributions. 64bit is needed to have full functionality there and also for a 32bit build.
+
+Also can it be installed on the 32 bit Version of them, but then it is limited to the OS itself and no cross platform build possible!
 
 Everything except the Linux x86 system becomes installed on user home folder, this does not match the "Filesystem
 Hierarchy Standard", but prevent access problems where normally a super user is needed.
@@ -31,6 +33,8 @@ Select what you want to include:
 As next select the Kodi (xbmc) branch where you want to start (default is master):
 *<p align="center">![Help Image 5](Mupel-Install-5.png)</p>*
 
+After this step becomes the configuration file stored to ```$HOME/.mupel/mupel.conf```, if you then interrupt the installation and start again becomes this used to prevent set of values again.
+
 <b>Step 5:</b>
 Then if you want to include CEF comes this branch where you want to start (default is there currently 2526-kodi):
 *<p align="center">![Help Image 6](Mupel-Install-6.png)</p>*
@@ -51,6 +55,11 @@ If you canceled to script selection can you continue install without them (Mac O
 
 <b>Step 7 (Optional):</b>
 The same as before comes if you has selected Apple iOS to install for cross platform build.
+
+<b>Step 8:</b>
+Now becomes <b>Chromium depot tools</b> and the CEF source code automatic loaded:
+*<p align="center">![Help Image 10](Mupel-Install-10.png)</p>*
+*<p align="center">![Help Image 11](Mupel-Install-11.png)</p>*
 
 ### Table of Contents
  - [General](#general)
