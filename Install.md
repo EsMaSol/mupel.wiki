@@ -25,6 +25,15 @@ cd Mupel
 <b>Step 3:</b>
 Select what you want to include:
 *<p align="center">![Help Image 4](Mupel-Install-4.png)</p>*
+<b>Warning:</b> Mac OS-X and iOS are not included in Mupel itself, related to the rights of them! To use it must guaranteed that Linux is installed on a Apple Mac OS X System!
+
+<b>Step 4:</b>
+As next select the Kodi (xbmc) branch where you want to start (default is master):
+*<p align="center">![Help Image 5](Mupel-Install-5.png)</p>*
+
+<b>Step 5:</b>
+Then if you want to include CEF comes this branch where you want to start (default is there currently 2526-kodi):
+*<p align="center">![Help Image 6](Mupel-Install-6.png)</p>*
 
 ### Table of Contents
  - [General](#general)
