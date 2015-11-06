@@ -68,6 +68,9 @@ Kodi and the CEF (if enabled) source code automatic loaded:
 <b>Step 8:</b>
 Now you go over the steps of enabled systems:
  1. [Linux installation help](Install-Linux)
+ 2. [Windows installation help](Windows-Install)
+
+-------------
 
 ### Table of Contents
  - [General](#general)
