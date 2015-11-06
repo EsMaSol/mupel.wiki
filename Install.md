@@ -11,6 +11,20 @@ Hierarchy Standard", but prevent access problems where normally a super user is 
 
 Also must be the source of them somewhere on the home folder!
 
+<b>Step 1:</b>
+Download the Mupel on your home folder with:
+```bash
+git clone http://github.com/EsMaSol/Mupel
+```
+<b>Step 2:</b>
+Change to them and start mupel-install:
+```bash
+cd Mupel
+./mupel-install
+```
+
+*<p align="center">![Help Image 4](Mupel-Install-4.png)</p>*
+
 ### Table of Contents
  - [General](#general)
  - [Start of installation](#start-of-installation)
